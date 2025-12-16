@@ -1,4 +1,5 @@
 import './App.css'
+import UseContextComponent from './component/useContext/UseContextComponent'
 import UseEffectComponenet from './component/useEffectComponent'
 import UseStateComponent from './component/UseStateComponent'
 
@@ -11,8 +12,11 @@ function App() {
         {/* <UseStateComponent /> */}
 
         {/* use effect */}
-        <UseEffectComponenet />
+        {/* <UseEffectComponenet /> */}
 
+        {/* use context */}
+        <UseContextComponent />
+      
       </div>
     </>
   )

@@ -9,6 +9,7 @@ const UseStateComponent = () => {
                 onClick={() => setArr([...arr, arr.length + 1])}
             >Add to array</button>  
             {JSON.stringify(arr)}
+          
 
 
             <button
