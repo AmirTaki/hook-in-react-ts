@@ -1,6 +1,7 @@
 import './App.css'
 import UseContextComponent from './component/useContext/UseContextComponent'
 import UseEffectComponenet from './component/useEffectComponent'
+import UseReducerComponent from './component/useReducerComponent'
 import UseStateComponent from './component/UseStateComponent'
 
 function App() {
@@ -15,11 +16,14 @@ function App() {
         {/* <UseEffectComponenet /> */}
 
         {/* use context */}
-        <UseContextComponent />
-      
+        {/* <UseContextComponent /> */}
+
+        {/* use reducer */}
+        <UseReducerComponent />
       </div>
     </>
   )
 }
 
 export default App
+// https://www.youtube.com/watch?v=zM_ZiSl2n2E   24:14
