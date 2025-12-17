@@ -1,8 +1,8 @@
 import './App.css'
 import CustomHookComponent from './component/CustomHookComponent'
+import EventMoreREactComponent from './component/EvenMoreReactComponent'
 import UseContextComponent from './component/useContext/UseContextComponent'
 import UseEffectComponenet from './component/useEffectComponent'
-import UseMemoComponent from './component/useMemoComponent'
 import UseReducerComponent from './component/useReducerComponent'
 import UseRefComponent from './component/useRefComponent'
 import UseStateComponent from './component/UseStateComponent'
@@ -28,7 +28,10 @@ function App() {
         {/* <UseRefComponent /> */}
 
         {/* Custom Hooks => use Memo */}
-        <CustomHookComponent />
+        {/* <CustomHookComponent /> */}
+
+        {/* Components: Exporting Props as an interface */}
+        <EventMoreREactComponent />
 
       </div>
     </>
