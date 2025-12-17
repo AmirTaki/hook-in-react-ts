@@ -1,4 +1,5 @@
 import './App.css'
+import CustomHookComponent from './component/CustomHookComponent'
 import UseContextComponent from './component/useContext/UseContextComponent'
 import UseEffectComponenet from './component/useEffectComponent'
 import UseReducerComponent from './component/useReducerComponent'
@@ -23,7 +24,10 @@ function App() {
         {/* <UseReducerComponent /> */}
 
         {/* use ref */}
-        <UseRefComponent />
+        {/* <UseRefComponent /> */}
+
+        {/* Custom Hooks */}
+        <CustomHookComponent />
       </div>
     </>
   )
