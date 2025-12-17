@@ -8,19 +8,19 @@ interface POST {
     body: string
 }
 
-interface IFetch {
-    data: Array<POST> | null,
+interface IFetch<T>  {
+    data: T | null,
     done: boolean
 } 
 
-const useFetchData = (url: string): IFetch => {
-    const [data, dataSet] =  useState<Array<POST> | null>(null)
+const useFetchData = <payload,> (url: string): IFetch<payload> => {
+    const [data, dataSet] =  useState<payload | null>(null)
     const [done, doneSet] = useState<boolean>(false)
 
     useEffect(() => {
         fetch(url)
             .then(resp => resp.json())
-            .then((d: Array<POST> | null) => {
+            .then((d: payload | null) => {
                 dataSet(d)
                 doneSet(true)
             })
@@ -30,7 +30,7 @@ const useFetchData = (url: string): IFetch => {
 }
 
 const CustomHookComponent = () => {
-    const {data, done} = useFetchData("https://jsonplaceholder.typicode.com/posts")
+    const {data, done} = useFetchData<Array<POST>>("https://jsonplaceholder.typicode.com/posts")
     return(
         <div className="">
             {done && data?.map((d: POST) => {
