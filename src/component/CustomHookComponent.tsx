@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 
 interface POST {
@@ -31,9 +31,14 @@ const useFetchData = <payload,> (url: string): IFetch<payload> => {
 
 const CustomHookComponent = () => {
     const {data, done} = useFetchData<Array<POST>>("https://jsonplaceholder.typicode.com/posts")
+    // use memo
+    const portLandTaps =  useMemo(() => 
+        (data || []).filter(d => d.title.includes('autem')) 
+    , [data])
+    console.log(portLandTaps)
     return(
         <div className="">
-            {done && data?.map((d: POST) => {
+            {done && portLandTaps?.map((d: POST) => {
                 return(
                     <div key = {d.id} className="flex flex-col ">
                         <h3>ID : {d.id}</h3>
@@ -46,5 +51,4 @@ const CustomHookComponent = () => {
         }</div>
     )
 }
-{}
 export default CustomHookComponent;
