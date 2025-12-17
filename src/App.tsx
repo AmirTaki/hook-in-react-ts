@@ -2,6 +2,7 @@ import './App.css'
 import UseContextComponent from './component/useContext/UseContextComponent'
 import UseEffectComponenet from './component/useEffectComponent'
 import UseReducerComponent from './component/useReducerComponent'
+import UseRefComponent from './component/useRefComponent'
 import UseStateComponent from './component/UseStateComponent'
 
 function App() {
@@ -19,7 +20,10 @@ function App() {
         {/* <UseContextComponent /> */}
 
         {/* use reducer */}
-        <UseReducerComponent />
+        {/* <UseReducerComponent /> */}
+
+        {/* use ref */}
+        <UseRefComponent />
       </div>
     </>
   )
